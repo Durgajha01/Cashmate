@@ -315,4 +315,4 @@ Suggested models:
 
 ## Author
 
-**Durga Jha** · [github.com/Durgajha01](https://github.com/Durgajha01)
+**Durga Kumari** · [github.com/Durgajha01](https://github.com/Durgajha01)
